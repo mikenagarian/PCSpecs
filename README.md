@@ -53,16 +53,6 @@ PCSpecs es una herramienta de auditoría de hardware que ejecuta un análisis co
 
 ---
 
-## 💡 ¿Cómo funciona?
-
-1. Ejecutas la aplicación (`PCSpecs.exe`)
-2. Ingresas un nombre para identificar el PC (ej: "Cliente_01", "PC_Oficina")
-3. Haces clic en "INICIAR"
-4. Esperas a que complete el escaneo (~30-60 segundos)
-5. Se genera automáticamente `Especificaciones_{nombre}_{hora}.txt`
-6. Archivo listo para consultar, enviar por email, o archivar
-
----
 
 ## 🌐 Soporte Multilingüe
 
@@ -88,26 +78,6 @@ PCSpecs incluye soporte completo para **Español** e **Inglés** con interfaz di
 
 ---
 
-## 🔍 ¿Qué datos son exactos?
-
-### Sin adivinanzas:
-
-**RAM**: 
-- Obtiene `SMBIOSMemoryType` directamente del BIOS
-- Mapeo simple: `24 → DDR3`, `26 → DDR4`, `34 → DDR5`
-- Velocidad y capacidad = datos reales de módulos
-
-**Discos**:
-- Obtiene `MediaType` del BIOS = SSD o HDD exacto
-- Obtiene `BusType` del BIOS = SATA, NVMe, SCSI exacto
-- No usa nombres (evita confusiones)
-
-**Hardware restante**:
-- CPU, GPU, motherboard = datos de fabricante
-- Network = conforme a adaptadores reales
-- Software = registry de Windows
-
----
 
 ## 📄 Ejemplo de salida
 
@@ -197,15 +167,11 @@ CPUUsage: 15.0%
 
 ## 🚀 Ejecución
 
-### Opción 1: .exe (recomendado)
+### .exe
 ```
 Doble clic en PCSpecs.exe
 ```
 
-### Opción 2: Script Python
-```bash
-python main.py
-```
 
 ---
 
@@ -220,3 +186,4 @@ python main.py
 ---
 
 **Listo para usar. Sin instalación. Sin complicaciones.** ✅
+
